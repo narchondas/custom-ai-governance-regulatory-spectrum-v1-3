@@ -76,3 +76,10 @@ Researchers should inspect the vocabulary audit table before drawing substantive
 
 <img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/a4c1efcc-fea2-4200-a3c7-49bb59228097" />
 
+
+
+## Zenodo archive and academic citation
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24894191.svg)](https://doi.org/10.5281/zenodo.24894191)
+
+Archontas, N. (2026). *Regulatory Spectrum — Custom AI Governance Artefact for Two-Jurisdiction Analysis v1.3* (Version 1.3) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24894191
